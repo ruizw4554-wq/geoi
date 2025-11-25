@@ -1,0 +1,7 @@
+{
+  "name": "EcoArea: Calculadora de Áreas",
+  "description": "Aplicación para obtener coordenadas GPS y calcular áreas de polígonos en el mapa.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
